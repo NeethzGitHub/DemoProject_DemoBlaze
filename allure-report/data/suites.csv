@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","26615","Verify purchase of product under Monitors category","chromium","2026-12-30","passed","2026-12-30","","AddToCartTest.spec.js","",""
+"","16361","Verify Add to Cart of a product in home screen","chromium","2026-12-30","passed","2026-12-30","","AddToCartTest.spec.js","",""
+"","27127","Verify purchase of product under Phones category","chromium","2026-12-30","passed","2026-12-30","","AddToCartTest.spec.js","",""
